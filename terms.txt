@@ -1,0 +1,643 @@
+1.- Introduction and Acceptance
+These general terms and conditions (the "Terms") govern your (“you”, “User”) relationship with Softonic International S.A. ("SOFTONIC", "we", "us", "our"). These Terms apply to all your interactions with us, whether you are:
+
+A user navigating our public websites (“User”).
+A registered user accessing services with a Softonic account (“Softonic Account”).
+A developer submitting or managing applications via our developer platform (“Developer”).
+These Terms contain:
+
+Rules governing the creation of a Softonic account (“Softonic Account Terms” Section 2 below).
+Specific terms governing the use of our public website www.softonic.com and all web pages/posts/blogs derived from it (“User & Business Terms” Section 3 below).
+Specific terms governing the use of our developer platform https://publishing-center.softonic.com/home (“Publishing Center Terms” Section 4 below).
+General provisions applicable to all interactions ("General Miscellaneous Provisions", Section 5 below).
+How you accept these Terms:
+
+lmplied acceptance: By accessing, browsing and/or where applicable, downloading content made available by SOFTONIC or by third‑party developers, on SOFTONIC's public websites (such as www.softonic.com), you implicitly agree to be bound by the User & Business acceptance signifies your agreement to all sections of these Terms, including those related to services you may not use immediately.
+When you navigate www.softonic.com and its subdomains, the User & Business Terms (Section 3) apply to your use. If you use the Publishing Centre, the Publishing Centre Terms (Section 4) apply to your use of that platform.
+
+SOFTONIC reserves the right to amend the content of these Terms from time to time to reflect legal changes or changes. Consequently, SOFTONIC recommends that users read these Terms each time they access and use the different services to review the terms applicable at that time.
+
+2.- Softonic Account Terms & Conditions
+(This section applies to all users who register for a Softonic Account)
+
+2.1. Account registration
+
+To access and use certain specific features, you must create a Softonic Account through the registration process specified by us. You must be of legal age to form a binding contract in your jurisdiction. By creating a Softonic Account, you represent and warrant that you meet this requirement. Registration requires you to provide truthful, accurate, complete and updated information, including but not limited to an email address and contact information. For this purpose, you guarantee the authenticity of all data provided.
+
+Your name and email address will be used for the purpose of creating and maintaining your account, enabling authentication, managing your relationship with SOFTONIC, and sending essential service‑related communications. These uses form part of the operation of the account‑based features and will be processed in accordance with Section 2.6, which governs the handling of information required to provide the relevant SOFTONIC Services.
+
+You are responsible for maintaining the accuracy of such information throughout the time you hold the account, and for updating it without undue delay whenever it is no longer current, accurate, or valid.
+
+You acknowledge that the use of the services associated with the Softonic Account are conditional upon being a registered user and that completing the registration process constitutes express acceptance of these Terms. Any unauthorized access to or use of the services associated with the Softonic Account is strictly prohibited and may result in immediate suspension or termination of access, in addition to any other necessary legal remedies.
+
+You are solely responsible for all the comments and actions associated with your Softonic Account and/or its credentials.
+
+2.2 Account security and confidentiality
+
+If you choose, or are provided with, access credentials (user ID, password, etc.), you must treat such information as confidential and not disclose it to any third party. Access credentials are unique, personal, non-transferable and may not be shared, sublicensed, or used by others. No assignment, even temporary, is permitted. You agree to use your password diligently and keep it secret. You will maintain the confidentiality and security of all access credentials and will notify SOFTONIC immediately upon becoming aware of any unauthorized access or suspected security breach related to your Softonic Account. You must notify SOFTONIC immediately if you become aware that your Softonic Account login details have been lost, stolen or otherwise compromised. You are responsible for costs and damages caused by the use of the different services by any third party using his/her password due to careless use or loss of it.
+
+2.3. Account functionalities and scope
+
+Your access credentials are unique, personal, non‑transferable and may not be shared, sublicensed, assigned, or used by any other person, even temporarily. You agree to choose a strong, unique password that is not reused across other services, to use it diligently, and to keep it secret at all times.
+
+You must take all reasonable measures to protect the confidentiality and security of your login details, including preventing access by unauthorized people and ensuring that your devices are adequately secured. You are responsible for maintaining the confidentiality and security of all access credentials.
+
+If you become aware of, or reasonably suspect, any unauthorized access, misuse, or security breach affecting your Softonic Account or credentials, you must notify SOFTONIC immediately and, without undue delay, change your password and take all appropriate steps to secure your account. You must also notify SOFTONIC without delay if your login details have been lost, stolen, disclosed, or otherwise compromised.
+
+SOFTONIC may take any measures it deems necessary to protect the integrity of the services, including temporarily restricting access, resetting credentials, or requiring additional verification.
+
+You will be liable for any costs, losses, or damages arising from the use of the services by any third party who gains access to your account due to your negligent handling, disclosure, careless use, or loss of your password or other authentication details.
+
+2.4. Third-Party registration
+
+Registration may require using credentials from a third-party provider (for example, a social network or identity provider). When registering or accessing the Softonic Account through such third‑party credentials, you must comply with the applicable terms and conditions of that third‑party service, and you remain solely responsible for ensuring that your use of those credentials is permitted under their policies.
+
+2.5. Account disablement
+
+SOFTONIC may disable any password or account at any time if, in our reasonable opinion, you have failed to comply with any provision of these Terms. SOFTONIC reserves the right to deny access to the services in cases of non‑compliance or where such action is necessary to protect the integrity or security of the platform.
+
+Access may be restored once the underlying issue has been resolved and you have demonstrated compliance with these Terms. SOFTONIC may require additional verification, updated information, or other reasonable assurances before re‑enabling your account or credentials.
+
+2.6. Privacy and data protection
+
+Any personal data that you provide when registering or using our services will be processed in accordance with our Privacy Policy and our Cookies Policy. These policies are integral to these Terms; you must read and accept them.
+
+2.7. Premium Account
+
+The Premium Account is a paid subscription that removes advertising from the Website and may include additional benefits that SOFTONIC introduces from time to time. Access to and use of a Premium Account is subject to payment of the applicable subscription fees, taxes and charges (the "Subscription Fees"), as displayed at the time of subscription checkout.
+
+To subscribe to a Premium Account, you must:
+
+(a)  hold an active Softonic Account or create one in accordance with Section 2 of these Terms;
+
+(b)  be of legal age to enter into a binding contract in your jurisdiction and, where applicable, meet any minimum age requirements imposed by applicable consumer law;
+
+(c)  provide valid payment details and expressly authorise recurring charge of the Subscription Fees;
+
+(d)  agree to and accept these Premium Account Terms at the time of subscription checkout.
+
+A Premium Account is strictly personal and non-transferable. You may not share, sublicense, or grant access to your Premium Account or its benefits to any third party.
+
+SOFTONIC offers the following subscription plans:
+
+Monthly plan: A subscription billed once per calendar month. The Subscription Fee is charged on the first day of each Billing Period and recurs monthly on the same date (or the last day of the month, where the relevant date does not exist in a given month).
+Annual plan: A subscription billed once every twelve (12) calendar months. The Subscription Fee for the full annual period is charged on the first day of each Billing Period and recurs annually on the same date.
+The applicable Subscription Fees for each plan are displayed on the checkout page prior to confirmation of your subscription and may be updated from time to time. SOFTONIC will give at least thirty (30) days' notice by email or in-service notification. If you do not accept the change, you may cancel before it takes effect. Continued use after the expiry of the previous period constitutes implied acceptance of the new Subscription Fees.
+
+Section applicable to EU consumers: by requesting immediate access to Premium account benefits at checkout, you acknowledge that your statutory fourteen (14)-day right of withdrawal under Directive 2011/83/EU is extinguished once the service begins, in accordance with Article 16(m).
+
+YOUR PREMIUM ACCOUNT SUBSCRIPTION WILL AUTOMATICALLY RENEW AT THE END OF EACH BILLING PERIOD UNLESS YOU CANCEL AT ANY TIME PRIOR TO THE RENEWAL DATE.
+
+You may cancel at any time via your Softonic Account settings. Whether you cancel before or after the renewal date, your Premium benefits remain active until the end of the billing period already paid. Once that period expires, your account reverts automatically to the standard (free) tier and automatic renewal is disabled. No refund is issued for any billing period already paid, except where required by mandatory applicable law.
+
+SOFTONIC does not store your full payment card details; such details are held and processed securely by a digital financial provider or first level in accordance with applicable Payment Card Industry Data Security Standards
+
+Your use of the Premium Account involves the processing of payments by third-party service providers, including Stripe Payments Europe, Ltd., Apple Inc. (Apple Pay), and Google LLC (Google Pay). Such payment processing is subject to the terms, conditions, and privacy policies of those providers, which are independent of SOFTONIC. SOFTONIC is not a party to those agreements and is not responsible for the acts or omissions of any third-party payment provider.
+
+If payment fails for any reason (including insufficient funds, expired card, or chargeback), SOFTONIC reserves the right to suspend or terminate your access to Premium Benefits immediately or after a reasonable grace period, at SOFTONICs discretion.
+
+The Premium Account provides access to the benefits described above. It does not guarantee uninterrupted availability, any specific user experience, or any particular result. SOFTONIC is not liable for any loss of enjoyment, lost savings, or indirect or consequential loss arising from temporary unavailability of any Premium benefit.
+
+3.- User & business terms and conditions
+3.1. Legal information and acceptance
+
+Use of the Websites includes accessing, browsing, or registering to use the Website and/or where applicable, downloading content made available by SOFTONIC or by third‑party developers on the Website.
+
+Please read these User & Business Terms carefully before you start to use any of the Websites and/or downloading content from them, as these will apply to your use of the Website.
+
+The use and/or download of content on the Website by users implies acceptance of all conditions contained in these User & Business Terms. By using any of the Websites you confirm that you accept these User & Business Terms and that you agree to comply with them.
+
+lf you do not agree to these User & Business Terms, you must not use and/or download content on the Website.
+
+Users can access, print, download and save these User & Business Terms at any time. These conditions will be permanently accessible on the Website. The most up‑to‑date version of these Terms will remain permanently available on the Website.
+
+SOFTONIC is a company that owns several domains that include, among others, the local country domains of Spain, France, Germany, ltaly, Brazil, China, Japan, the Netherlands, Turkey, Korea, and Poland.
+
+SOFTONIC Privacy Policy and Cookies Policy are an integral part of these User & Business Terms, so you also unreservedly accept these Policies and agree to be bound by them.
+
+Some services accessible by users from the Website may be subject to special term or conditions, or instructions that may replace, complement and/or modify these User & Business Terms. This includes, without limitation, the terms and conditions governing the use of SOFTONIC’s own mobile applications, which apply in addition to these Website Terms whenever users download or interact with such applications.
+
+When applicable, the special conditions shall be made available to the user in a clear manner and must be accepted by the user before the provision of that particular service. In case of discrepancies, the special conditions shall prevail over these User & Business Terms.
+
+lt is possible that during the provision of services included on the Website, the domain name under which such services are provided may be modified. Therefore, users know and accept this possibility, while the conditions accepted by users by these User & Business Terms remain in full force and effect.
+
+SOFTONIC legally reserves the right to deny access, at any time and without prior notice, to those users who do not comply with these User & Business Terms at any time.
+
+SOFTONIC also offers certain services aimed at businesses (“B2B services”) through the Softonic for Business platform, which publishes editorial content designed to promote or analyze third-party software and digital services. These B2B services may include affiliate models, whereby SOFTONIC integrates links (“Affiliate Links”). SOFTONIC may receive a commission if users download such software or applications through the destination website of an Affiliate Link. These Affiliate Links will always redirect users to the official or authorized websites of the affiliated third parties. In this regard, Editorial content published on Softonic for Business may include Affiliate Links, although not all do.
+
+In addition to Affiliate Links, certain software or digital content may be made available for direct download from the Softonic website. Unless expressly stated otherwise, such content is developed, owned, and provided by third‑party developers or partners, and not by SOFTONIC. SOFTONIC does not claim ownership of, or responsibility for, third‑party content made available through the platform, except for content that is explicitly identified as being authored or owned by SOFTONIC.
+
+To the extent permitted by applicable law, SOFTONIC is not responsible for any downloads initiated by users, nor for the installation, use, performance, security, compatibility, or consequences arising from any third‑party applications, files, or software obtained through the platform. Users download, install, and use third‑party software entirely at their own risk, and are solely responsible for verifying its safety, legality, suitability, and compatibility with their devices and intended purposes.
+
+The use of the Softonic is governed by these User & Business Terms. Certain features, services, or commercial collaborations may be subject to specific written agreements entered into between SOFTONIC and an affiliate partner. In the event of any conflict or inconsistency between these User & Business Terms and the provisions of such a specific written agreement, the terms of the specific agreement shall prevail with respect to the affected relationship or service.
+
+This rule of precedence applies without prejudice to any additional terms, licences, or conditions imposed by third‑party developers when users download or access third‑party software through the Softonic platform, whether via Affiliate Links or through direct download options.
+
+3.2. Accessing the website
+
+The Website is made available to you "as is", without any implied warranty and free of charge.
+
+SOFTONIC does not guarantee that the Website, or any service or content on it, will always be available or be uninterrupted. Access to the Website is permitted on a temporary basis (SOFTONIC offers the Website service for a duration restricted to the moment in which users access and connect to the Website or to any other of service offered). SOFTONIC may suspend, withdraw, discontinue or change all or any part of the Website without notice. SOFTONIC will not be liable to the users if for any reason the Website is unavailable at any time or far any period.
+
+Users are also responsible for ensuring that any person who access the Website through their devices or internet connection are aware of these User & Business Terms and other applicable terms and conditions and that they comply with them.
+
+SOFTONIC does not represent that content available on or through the Website is appropriate or available in other locations. SOFTONIC may, at its sole discretion, limit or restrict access to the Website or to any specific service, feature, or content to any person, territory, or jurisdiction at any time, including for regulatory, legal, technical, or commercial reasons.
+
+3.3. Registration and account
+
+To access certain services or submit contributions to the Website, you are required to register and maintain an active Softonic Account.
+
+The creation, management, and terms governing the Softonic Account itself are managed by Section 2 "Softonic Account Terms".
+
+3.4. Terms of use of the contents and services
+
+Use of the Website and its content is entirely voluntary and under the sole and exclusive responsibility of the user. Some services are exclusive to certain users and their access is restricted.
+
+Users may solely access the content and services through the means or procedures that have been made available for this purpose on the Website or used on the Internet for this purpose, provided they do not involve the violation of intellectual or industrial property rights circumvent any technical protection measures, or cause any damage, disruption, or impairment to the Website, its systems, or the content and services offered through it.
+
+Any attempt to access the Website or its services through automated means, unauthorized tools, scripts, scraping technologies, reverse engineering, or any other method not expressly permitted by SOFTONIC is strictly prohibited.
+
+Users are obliged to use the Website, downloading content and accessing services in a diligent, proper and lawful manner and, in particular, agree to refrain from behavior including but not limited to the following (hereinafter “acceptable use”):
+
+use of the Website, content and services in a manner that results in activity which is illegal, immoral or against generally accepted best practices or public order;
+use of the Website, content and services in a way that breaches any applicable local, regional, national or international law or regulation;
+transmitting or disseminating information, data, content, messages, graphics, drawings, sound and/or images, photographs, recordings, software and, in general, any material that is obscene, offensive, vulgar or that may induce activity which is criminal, slanderous, defamatory, violent or, in general, contrary to law, moral rights or generally accepted best practices or public order;
+reproducing, duplicating, copying, reselling or distributing any part of the Website or the content, or allow public access to them through any form of public communication, or transform or modify it, unless with the permission of the copyright owner or corresponding rights holder;
+infringing intellectual or industrial property belonging to third parties or SOFTONIC;
+using the services and content in a way that could undermine or overload the operation of the Website;
+not to access without authority, interfere with, damage or disrupt any part of the Website, any equipment or network on which the Website is stored; any software used in the provision of the Website, or any equipment or network or software owned or used by any third party; that is unlawful or fraudulent or has any unlawful or fraudulent purpose or effect;
+using the Website, content and services and, in particular, information of any kind obtained through the Website for any advertising purposes and, in particular, for sending, or procuring the sending of advertising, communications for direct marketing purposes or for any other commercial purpose, unsolicited or unauthorized advertising and promotional material or any form of similar solicitation, unsolicited messages or addressed to a number of people, or to sell or otherwise disclose such information without the authorization of the addressee and SOFTONIC;
+knowingly transmitting any data, send or upload any material that contains viruses, Trojan horses, worms, time-bombs, keystroke loggers, spyware, adware or any other harmful programs or similar computer code designed to adversely affect the operation of any computer software or hardware;
+(l) sending, knowingly receiving, uploading, downloading, using, re-using any material or content which does not comply with SOFTONIC content standards below;
+
+(m) using the Website, content and services for commercial purposes, except as expressly authorized by SOFTONIC, such as in the case of commercial affiliation models.
+
+(n) engaging in any form of unsolicited communication, spam, phishing, fraudulent schemes, or deceptive practices.
+
+(o) impersonating any person or entity, or misrepresenting your identity or affiliation in any way;
+
+(p) attempting to circumvent, disable, or interfere with any security feature, authentication mechanism, or technical protection measure implemented on the Website.
+
+Users are liable for damages of any kind that SOFTONIC may suffer directly or indirectly as a result of any breach of these User & Business Terms or the law relating to the use of the Website.
+
+SOFTONIC may from time to time provide interactive services on the Website, including, without limitation, chat rooms, bulletin boards, discussion forums, blogs, articles with public comments or social media platforms. Users must read and accept these User & Business Terms before contributing any information, material or content to the Website or to any interactive services associated with it.
+
+Where SOFTONIC does provide any interactive service, SOFTONIC will provide clear information to the users about the kind of service offered, if it is moderated and what form of moderation is used, including whether it is human or technical. SOFTONIC may use, for instance, spam filters or word filters to automatically prevent the uploading or publication of, or block or delete contributions containing inappropriate words or phrases.
+
+Website, and SOFTONIC expressly excludes its liability for any loss or damage arising from the use of any interactive service by a user in contravention of these User & Business Terms or any applicable legislation, whether the service is moderated or not.
+
+This Website may include information and materials uploaded by other users of the Website. This information and these materials have not been verified or approved by SOFTONIC. The views expressed by other users on our site do not represent SOFTONIC views or values. The views expressed by users on the Website or the interactive services do not represent SOFTONIC views, values, opinions or positions and the users are responsible for their comments and for the information, material or content they publish.
+
+Where SOFTONIC does moderate an interactive service, SOFTONIC will normally provide the user with means of contacting the moderator, should a concern or difficulty arise. Users may also report illegal activity or information, material or content which is unlawful or violates these User & Business Terms at any time via SOFTONIC online content complaint form available. Once the form is filled in and submitted, SOFTONIC will review and investigate the request and, if appropriate, will promptly take action.
+
+The following content standards apply to any and all information, material or content that users contribute to the Website and to any interactive services associated with it (the "Contributions"). The user must comply with the spirit and the letter of these standards, which apply to each part of any contribution as well as to its whole.
+
+Contributions must:
+
+Be accurate (where they state facts).
+Be genuinely held (where they state opinions).
+Comply with applicable law in Spain and in any country from which they are posted.
+Contributions must not:
+
+Contain any material which is defamatory of any person.
+Contain any material which is obscene, offensive, hateful or inflammatory.
+Contain images or videos.
+Promote sexually explicit material.
+Promote violence.
+Be made in breach of any legal duty owed to a third party, such as a contractual duty or a duty of confidence.
+Promote any illegal activity.
+Be threatening, abuse or invade another's privacy, or cause annoyance inconvenience or needless anxiety.
+Be likely to harass, upset, embarrass, alarm or annoy any other person.
+Be used to impersonate any person, or to misrepresent your identity or affiliation with any person.
+Give the impression that they emanate from SOFTONIC if this is not the case.
+Advocate, promote or assist any unlawful act such as (by way of example only) copyright infringement or computer misuse.
+Infringe any applicable law or regulation.
+Failure to comply with the obligations set out herein constitutes a material breach of the User & Business Terms upon which users are permitted to use the Website, and may result in SOFTONIC taking all or any of the fallowing actions:
+
+immediate, temporary or permanent withdrawal of the user's right to use the Website.
+immediate, temporary or permanent removal of any contribution, posting or material uploaded by the user to the Website or any interactive service associated to it.
+Sending of a warning to the user.
+Eliminate or temporarily block the Softonic Account.
+Legal proceedings against the user far reimbursement of all costs on an indemnity basis (including, but not limited to, reasonable administrative and legal costs) resulting from the breach.
+Further legal action against the user.
+Disclosure of such information to law enforcement authorities as reasonably necessary and to the extent permitted by law.
+
+SOFTONIC excludes liability for actions taken in response to breaches of these User & Business Terms. The responses described in these User & Business Terms are not limited, and SOFTONIC may take any other action which is appropriate in its best interests. The Developer of third-party applications and content promoted in Softonic.com
+
+public display the contribution of the Website. Users expressly authorize SOFTONIC to use the Contributions published, uploaded or sent by them far the promotion and marketing of the Website.
+
+In accordance with the provisions of our Privacy Policy, SOFTONIC has the right to disclose the user's identity to any third party who is claiming that any contribution or content posted or uploaded by such user to the Website or any interactive service constitutes a violation of their intellectual property rights, their right to privacy or any other of their rights.
+
+Users must ensure that any information, material, or content they contribute to the Website or to any interactive services complies not only with the content standards set out in this section, but also with the user conduct rules and prohibitions established in the “Acceptable Use” section of these User & Business Terms. In particular, users must refrain from posting any content or engaging in any behavior that would constitute a breach of those rules, including conduct that is unlawful, harmful, infringing, misleading, defamatory, obscene, violent, discriminatory, or otherwise contrary to law, public order, or generally accepted best practices.
+
+In addition to any moderation measures that SOFTONIC may apply, users may report at any time any information, material, or content posted within the Website’s interactive services that they consider unlawful, harmful, infringing, abusive, or otherwise in violation of these User & Business Terms. Reports may be submitted through via email (legal@softonic.com).
+
+Upon receiving a report, SOFTONIC will review and assess the information in good faith and may, at its sole discretion, take any action it deems appropriate, including removing or disabling access to the reported content, restricting or suspending the user who posted it, or applying additional moderation measures. SOFTONIC does not guarantee the removal of any specific content and assumes no obligation to act on every report but will handle such notifications in accordance with applicable law and with its internal safety and compliance procedures.
+
+This Website takedown mechanism complements, and does not limit or replace, the content reporting and takedown mechanism applicable to third‑party software or Applications made available through Softonic.com.
+
+3.5. Intellectual property rights
+
+The Website and its content are protected by copyright laws and treaties around the world. AII such rights are reserved.
+
+Users will respect the industrial and intellectual property rights of SOFTONIC and of third parties at all times. Users acknowledge and agree not to have any right, title or interest over those intellectual property rights, nor have right to use, except to the extent permitted under these User & Business Terms. Use of the Website is strictly limited to accessing, browsing, or registering to use the Website, and, where applicable, downloading content made available by SOFTONIC or by third‑party developers, subject to the specific terms and conditions governing such content. This includes, where relevant, the specific conditions applicable to Applications made available through Softonic.com and to any third‑party software or applications distributed through it.
+
+Nothing in these  User & Business Terms shall  be construed as an assignment or license, in whole or in part,  of SOFTONIC’s or any third party’s intellectual or industrial property rights, nor shall it affect the ownership of such rights, unless expressly stated otherwise in writing.
+
+lt is expressly prohibited to reproduce, distribute, modify, transfer, communicate or make available to the public, extract, reuse, resend and in any other manner use by any means the Website or any of the parts or elements thereof (including, but not limited to text, design, graphics, information, data, archives, sound files and/or images, logos, etc.), unless the holder of the relevant rights (either SOFTONIC ora third party) has provided its prior written authorization or if it is permitted by law. The breach of these obligations may constitute a violation of the intellectual or industrial property rights and other applicable laws.
+
+Users must not use any part of the information, content or material on the Website for commercial purposes without obtaining a license to do so from SOFTONIC or its licensors.
+
+lt is expressly prohibited to access or obtain, or attempt to access or to obtain the information, materials or content of the Website through means or procedures other than those which, if any, (i) have been made available to users or have been indicated for this purpose; or, in general, (ii) are commonly used on the Internet for this purpose, provided that they do not imply a risk of damage, mutilation or uselessness of the Website, the information, materials or content.
+
+Each party will immediately inform the other one, through any of the contact ways referred to in these User & Business Terms, of any violation of intellectual or industrial property rights they may be aware of and shall fully cooperate in the defense of such rights.
+
+lf you use, copy or download any part of our Website in breach of these User & Business Terms, the user's right to use the Website will cease immediately and the user must, at SOFTONIC's option, return or destroy any copies of the materials the user has made.
+
+Third-party applications or software promoted through the editorial content or through Affiliate Links remain the property of their respective owners. SOFTONIC assumes no ownership or responsibility for such software or applications, acting solely as an intermediary. Any download or use of third‑party software is subject to the terms, licenses, and conditions established by the relevant third‑party developers or rights holders, as well as, where applicable, the specific terms governing the Applications made available through Softonic.com.
+
+3.6. No reliance on information
+
+The content on the Website is provided for general information only. lt is not intended to constitute professional, technical, legal, financial, or any other form of advice on which users should rely. Users must obtain professional or specialist advice before taking, or refraining from, any action on the basis of the content on the Website.
+
+SOFTONIC makes no representations, warranties or guarantees, whether express or implied, that the Website or any information or content on it is accurate, complete or up-to-date or will be free from errors or omissions.
+
+The Website may include information, opinions, reviews, comments, or other materials uploaded or contributed by users. Such user‑generated content is provided voluntarily by users and has not been verified, reviewed, or approved by SOFTONIC. SOFTONIC does not warrant that user contributions reflect actual experiences, that users have tried or used the products or services they comment on, or that such contributions are accurate, complete, or reliable. The views expressed by users do not represent SOFTONIC’s views, values, or opinions, and users remain solely responsible for the content they publish.
+
+3.7. Disclaimer of warranties and liability
+
+Nothing in these User & Business Terms excludes or limits SOFTONIC liability for death or personal injury, for gross negligence or wilful misconduct, or any other liability that cannot be excluded or limited by law.
+
+To the extent permitted by law, SOFTONIC excludes all conditions, warranties, representations or other terms which may apply to the Website or any information, content or material on it, whether express or implied.
+
+SOFTONIC reserves the right to terminate the users' access to the Website as well as the provision of any or all content or service provided through it at any time and without notice, for technical, security, maintenance or power failure reasons or any other reasonable cause. Accordingly, SOFTONIC does not guarantee the reliability, availability or continuity of the Website, the content or the services, so that the use of them by users is done at their own risk, and SOFTONIC cannot be held liable for any loss or damage arising under or in connection with the use of, or inability to use the Website or services or the discontinuance or unavailability of the Website or services.
+
+SOFTONIC will not be held liable for any interruptions to such services, delays, errors, malfunctions and, in general, any other problems that originate from causes beyond the reasonable control of SOFTONIC, and/or due to willful misconduct or fault of users and/or due to Force Majeure. Force Majeure is understood to include all those events beyond the reasonable control of SOFTONIC, such as failures of third parties, operators or service companies, acts of government, lack of access to third-party networks, acts or omissions by public authorities, those produced as a result of natural disasters, power outages, and the attack by hackers or other third parties to the security or integrity of the system. In any case, whatever their cause to the extent permitted by the applicable law, SOFTONIC shall have no liability whatsoever for any direct or indirect damages, consequential damages and/or loss of profits.
+
+To the extent permitted by the applicable law, SOFTONIC excludes all liability for damages of any kind that may result from the lack of truthfulness, accuracy, completeness and/or timeliness of the content transmitted, stored, made available or received, obtained or accessed through the Website.
+
+SOFTONIC is not responsible for the content, accuracy, legality, or reliability of any third‑party software, applications, or services promoted through editorial content or accessed through Affiliate Links. Third‑party applications or software remain the exclusive property and responsibility of their respective owners
+
+The Website may include information, opinions, reviews, comments, or other materials uploaded or contributed by users. Such user‑generated content is provided voluntarily by users and has not been verified, reviewed, or approved by SOFTONIC.SOFTONIC is not responsible for the content or information collected in the Website, nor for the users' contributions or for those opinions, comments, insights or other communications that are not issued directly by SOFTONIC. Moreover, SOFTONIC excludes liability for the content or contributions that users send SOFTONIC via email, the Application or any other means, therefore, the users being liable for content or contributions sent by them. Similarly, SOFTONIC is not liable for the use that users make of the content of the Website or their passwords, and any other material contained on the Website that potentially constitutes a violation of any regulations, national or international, of the rights of intellectual property or other rights of third parties.
+
+SOFTONIC undertakes to comply with the security legal obligations and to adopt all security measures that are mandatory under applicable law. However, SOFTONIC cannot and does not warrant that internet transmissions are completely private or secure, that any information may not be read or intercepted by others, or that there will not be any
+
+Similarly, SOFTONIC will not be held liable for any possible security errors that may occur through the use of outdated versions of browsers, or for any consequences that may arise from malfunctions of browsers, either by improper configuration, computer virus or any other cause not directly related to SOFTONIC.
+
+The editorial content published on Softonic for Business is provided for informational or promotional purposes only and does not constitute professional, technical or legal advice. SOFTONIC acts solely as an independent publisher of articles about third-party applications or software, and does not endorse, guarantee, or assume responsibility for the opinions, statements, assessments, or conclusions expressed by the authors of such articles.
+
+SOFTONIC does not verify, review, or validate the accuracy, completeness, reliability, legality, or intellectual property compliance of the editorial content or of any materials included in such articles. The views and opinions expressed in the editorial content are solely those of the respective authors and do not represent SOFTONIC’s views, values, or positions. To the extent permitted by applicable law, SOFTONIC excludes all liability for any errors, omissions, inaccuracies, infringements of third‑party rights, or damages arising from reliance on editorial content.
+
+Some of the links included in the editorial content may form part of affiliate agreements between SOFTONIC and the corresponding third‑party providers. In any case, the download, installation, access, or use of any third‑party application or software referenced in the editorial content is carried out solely at the user’s own responsibility and is subject to the terms and conditions established by the relevant third‑party developers or rights holders.
+
+SOFTONIC does not guarantee, directly or indirectly, the quality, availability, legality, reliability, suitability, or performance of any third-party applications or software offered through the Website or accessible through Affiliate Links. SOFTONIC shall not be liable for any damages, losses, liabilities, or consequences resulting from the use - or inability to use - such application or software , including, but not limited to: data loss, business disruption, security breaches, malfunction or incompatibilities. Any claim, dispute or support request related to third-party application or software download through the Affiliate Links must be addressed directly to the respective developer, distributor, provider or owner and will be governed solely by their applicable terms and conditions.
+
+3.8. Links to third party sites (outbound links)
+
+The Website may include technical linking devices, directories, and even search tools that allow users to access other sites (“Linked Sites”) solely with the purpose to facilitate the search for and access to information, content, and services available on the Internet.
+
+In the event that users consider that a Linked Site contains illegal or inappropriate content then they should promptly contact SOFTONIC via email (legal@softonic.com), indicating: (a) the name of the sender, telephone number and email address for responses; (b) a description of the facts that reveal the illegal or inappropriate nature of the Linked Site; and, (c) a confirmation that the information contained in the communication is an accurate statement. However, in no event will such a communication imply an automatic removal of such Linked Site, nor does it imply any actual knowledge by SOFTONIC of the activities and/or contents specified by the sender.
+
+SOFTONIC reserves the right to delete any link already published on the Website if the relevant Linked Site undergoes any change or when the content and/or services do not comply with the principles or provisions of these User & Business Terms or with the current legislation.
+
+In no event does the existence of Linked Sites deem the existence of agreements or any business relationship between SOFTONIC and those who run, manage, are responsible for or owners of such Linked Sites, nor the support, approval, recommendation, promotion or identification of SOFTONIC with the content or services offered by them.
+
+SOFTONIC (i) does not assume any responsibility for the content or services of other websites, and shall not be held liable for any losses or damages caused by the unlawfulness, quality, unavailability, error or use of the content and/or services of the Linked Sites nor for any other damage that is not directly attributable to SOFTONIC except for that which may be set out herein; and (ii) does not guarantee the absence of viruses or other similar elements which may cause alterations in the users’ information systems (hardware and software), electronic documents and/or files. SOFTONIC is not responsible for the results obtained through the Linked Sites.
+
+If users choose to visit and/or use any of the Linked Sites then they do so at their own risk and must take appropriate protective measures against viruses or other harmful elements.
+
+In certain cases, links to third parties websites may be part of commercial affiliation models between SOFTONIC and third parties. In such cases, when the user accesses an application or software and downloads through the Affiliate Link, SOFTONIC may receive financial compensation for doing so. Notwithstanding the foregoing, the download and use of such application or software shall be governed solely by the terms and conditions of the provider of the application or software.
+
+3.9. Links to the website (inbound links)
+
+In the event that a third party links to any of SOFTONIC’s Websites domain or subdomain names (or a specific country variant of such domain), SOFTONIC may seek, at any time and without providing the reasons for the request, the removal of any link to the Website, after which the party responsible for such site should immediately proceed to the elimination of such inbound link.
+
+The insertion of the link will in no event imply the existence of agreements or a relationship between SOFTONIC and the relevant third party or the approval by SOFTONIC of the content and services offered in the relevant website.
+
+3.10. Privacy and protection of personal data
+
+Any personal data that users provide when using the Website or collected by SOFTONIC will be processed in accordance with our Privacy Policy and our Cookies Policy. Users must read and accept the Privacy Policy before providing personal data to SOFTONIC. Likewise, the user’s consent will always be required before placing cookies and process User’s data by these means according to our Cookies Policy.
+
+3.11. Changes to these terms of use and to the website
+
+SOFTONIC reserves the right to amend the content of these User & Business Terms from time to time to reflect legal changes or changes to the Website or the contents and services offered therein. Consequently, SOFTONIC recommends that users read these conditions each time they access and use the Website to review the terms applicable at that time.
+
+In this sense, SOFTONIC offers the Website service for a duration restricted to the moment in which users access and connect to the Website or to any other of service offered.
+
+SOFTONIC may update the Website and change the content, design, presentation and/or the configuration at any time without prior notice.
+
+In this sense, the Softonic for Business platform may include additional functionalities over time, such as public comments of the users. SOFTONIC reserves the right to edit, suspend or remove any content published on the Softonic for Business platform at its sole discretion and without prior notice, particularly in cases where the content no longer meets editorial or commercial standards.
+
+3.12. . Software and third‑party download links
+
+SOFTONIC reserves the right to amend the content of these User & Business Terms from time to time to reflect legal changes or changes to the Website or the contents and services offered therein. Consequently, SOFTONIC recommends that users read these conditions each time they access and use the Website to review the terms applicable at that time.
+
+In this sense, SOFTONIC offers the Website service for a duration restricted to the moment in which users access and connect to the Website or to any other of service offered.
+
+SOFTONIC may update the Website and change the content, design, presentation and/or the configuration at any time without prior notice.
+
+In this sense, the Softonic for Business platform may include additional functionalities over time, such as public comments of the users. SOFTONIC reserves the right to edit, suspend or remove any content published on the Softonic for Business platform at its sole discretion and without prior notice, particularly in cases where the content no longer meets editorial or commercial standards.
+
+4.- Publishing Center Terms & Conditions
+4.1. Legal information and acceptance
+
+These Publishing Centre Terms govern your access to and use of SOFTONIC Publishing Centre (the “Marketplace”), including all content, functionality, and services offered on or through the Marketplace.
+
+Please read these Publishing Centre Terms carefully before you start to use the Marketplace. By registering for, accessing, or using the Marketplace in any manner, you agree to be bound by these Publishing Centre Terms in their entirety.
+
+If you do not agree to be bound by these Publishing Centre Terms, do not access or use the Marketplace.
+
+You can access, print, download and save these Publishing Centre Terms at any time. These conditions will be permanently accessible on the Website.
+
+4.2. Eligibility and scope
+
+You may not use the Marketplace if you are in a jurisdiction that is subject to sanctions, embargoes, or trade restrictions imposed by the European Union, the United States, or any other applicable jurisdiction.
+
+SOFTONIC reserves the right to update, revise, or otherwise modify these Publishing Centre Terms at any time by posting updated Publishing Centre Terms on the Marketplace. All changes are effective immediately upon posting and apply to all access to and use of the Marketplace thereafter. Your continued use of the Marketplace constitutes acceptance of such changes.
+
+SOFTONIC legally reserves the right to deny access, at any time and without prior notice, to those users who do not comply with these Publishing Centre Terms.
+
+4.3. Account registration and access credentials
+
+In order to submit and/or upload any content to the Marketplace, registration and authentication via an active Softonic Account are required.
+
+The creation, management, and terms governing the Softonic Account itself are exclusively managed by Section 2 “SOFTONIC ACCOUNT TERMS & CONDITIONS" of these Terms.
+
+4.4. Marketplace usage
+
+When using the Marketplace and any apps (hereinafter, “App”) obtained from it, you commit to strict adherence to all applicable local, national, and international laws, regulations, and governmental orders. This comprehensive obligation includes but is not limited to: (i) Respecting copyrights, trademarks, patents, trade secrets, and other proprietary rights of all parties, including SOFTONIC and third-party developers; (ii) Ensuring your use of the Marketplace and Apps does not compromise network security or facilitate malicious activities; (iii) Adherence to all applicable anti-bribery and anti-corruption laws. Any use of the Marketplace or Apps that violates these laws is strictly prohibited and may lead to immediate termination of your access and potential legal action.
+
+SOFTONIC explicitly states that it does not develop, create, validate, formally review, or endorse any of the Apps listed on the Marketplace. Our role is limited to providing a platform for developers to make their Apps available to users. The inclusion or presence of an App on the Marketplace does not, in any way, imply SOFTONIC’s approval, recommendation, warranty, certification, or endorsement of that App's quality, safety, security, functionality, or compliance with any standards. All Apps are supplied by independent third-party developers, who are solely responsible for their respective Apps. SOFTONIC assumes no responsibility or liability for the content, performance, or any aspect of third-party Apps. Your decision to download or use any App is based solely on your own judgment and risk assessment.
+
+You acknowledge that the services may include features, tools, or content that are generated by or assisted by artificial intelligence ("AI Content"). SOFTONIC makes no representations, warranties, or guarantees, whether express or implied, as to the accuracy, completeness, suitability, or reliability of any AI Content. All AI Content is provided on an "as is" and "as available" basis, with all faults. You explicitly understand and agree that you are solely responsible for any use you make of such AI Content. You must independently review and verify all AI Content before using or relying on it for any purpose. SOFTONIC expressly disclaims all liability for any errors, inaccuracies, or omissions in such content, or for any loss, damage, or harm of any kind incurred as a result of your use of, or reliance on, any AI Content provided through the services.
+
+4.5. Intellectual property rights
+
+All intellectual property rights, title, and interest in and to the Marketplace itself, including but not limited to its underlying software, visual interfaces, graphic design, compilation of content, algorithms, databases, underlying code, methods, and any related documentation, are and shall remain the exclusive property of SOFTONIC or its licensors. This protection extends to all enhancements, derivatives, and modifications made to the Marketplace. Except as expressly and explicitly provided in these Publishing Centre Terms, such as the limited license granted to you for accessing and using the Marketplace in accordance with these Publishing Centre Terms, nothing herein shall be construed as granting, by implication, estoppel, or otherwise, any right or license to use any of SOFTONIC’s intellectual property. You agree not to copy, modify, distribute, sell, or lease any part of our intellectual property, nor may you reverse engineer or attempt to extract the source code of the Marketplace, unless laws prohibit these restrictions or you have our explicit written permission. Any unauthorized use of SOFTONIC’s intellectual property is strictly prohibited and may result in legal action.
+
+The Marketplace may display various trademarks, logos, service marks, company names, product names, and other proprietary designations that are not owned by SOFTONIC. All such third-party intellectual property is the exclusive property of their respective owners. Your use of the Marketplace does not grant you any right or license to use any third-party trademarks, logos, or service marks without the prior written consent of the respective owners. You acknowledge and agree to respect the intellectual property rights of all third parties whose content or marks appear on the Marketplace.
+
+We highly value your insights and strive to continuously improve the Marketplace. If you choose to submit any suggestions, comments, ideas, improvements, enhancement requests, recommendations, bug reports, or other feedback regarding the Marketplace or its features (collectively, " Feedback "), you hereby grant SOFTONIC a worldwide, perpetual, irrevocable, non-exclusive, royalty-free, fully paid-up, transferable, and sublicensable license to use, reproduce, modify, adapt, publish, translate, create derivative works from, distribute, publicly perform, and publicly display such Feedback in any form, media, or technology, whether now known or hereafter developed, for any purpose, including for the development, improvement, and marketing of the Marketplace and other SOFTONIC products and services. This license is granted without any obligation for compensation or attribution to you. You understand that SOFTONIC is not obligated to use your Feedback but may do so freely and without restriction.
+
+4.6. Prohibited conduct and content
+
+You are expressly prohibited from, directly or indirectly, engaging in any of the following activities in connection with your use of the Marketplace or your submission of Developer Content. Any such actions are considered a material breach of these Publishing Centre Terms and may result in immediate termination of your access and other legal remedies: a) Using the Marketplace in any manner that violates or encourages the violation of any applicable local, national, or international law, statute, ordinance, regulation, treaty, or governmental order. This includes, but is not limited to, laws related to privacy, data protection (e.g., GDPR), consumer rights, export control, intellectual property, fraud, anti-money laundering, or anti-terrorism.
+
+b) Uploading, submitting, transmitting, or distributing any Developer Content that infringes upon, misappropriates, or violates the intellectual property rights (including copyrights, patents, trademarks, and trade secrets), privacy rights, publicity rights, contractual rights, or any other proprietary or legal rights of any third party. This also includes content that is defamatory, obscene, pornographic, abusive, harassing, threatening, hateful, discriminatory, or otherwise objectionable, as determined by SOFTONIC in its sole discretion.
+
+c) Misrepresenting your identity, affiliation with any person or entity, or the origin of any Developer Content. This includes impersonating any person or entity, falsely stating or otherwise misrepresenting your affiliation with a person or entity, or using false headers or otherwise manipulating identifiers to disguise the origin of any Developer Content transmitted through the Marketplace.
+
+d) Attempting to interfere with, disrupt, disable, overburden, or compromise the proper working, security, integrity, or availability of the Marketplace or its underlying infrastructure, networks, or connected systems. This includes, but is not limited to, introducing viruses, worms, defects, Trojan horses, or any other malicious code or technologically harmful material, or attempting to gain unauthorized access to any part of the Marketplace, other user accounts, or computer systems or networks connected to the Marketplace.
+
+e) When uploading or otherwise making available any Software and Developer Content on the Marketplace, you commit to ensuring that your software and content does not fall into, and is not included within, any of the prohibited or restricted categories. These categories include, but are not limited to: (i) adult or sexually explicit content; (ii) gambling or betting applications; (iii) applications promoting violence, discrimination, or hate speech, malware, spyware: (iv) applications violating security policies¸ (v) applications facilitating unauthorized access to copyrighted materials; (vi) cryptomining or cryptocurrency speculation tools; (vii) health-related tools that provide diagnostic, therapeutic, or medical advice without regulatory approval.
+
+f) Using any robot, spider, scraper, or other automated means or interface not provided or authorized by SOFTONIC to access the Marketplace, extract data, or collect information from the Marketplace without SOFTONIC’s explicit prior written permission. This also prohibits the use of automated systems to send more request messages to the Marketplace servers in a given period than a human can reasonably produce in the same period by using a conventional web browser.
+
+6SOFTONIC takes violations of this section very seriously. We reserve the right, but are not obligated, to investigate any suspected violations of these Publishing Centre Terms. Such investigations may involve cooperating with law enforcement authorities and third parties in the investigation and prosecution of illegal activities. SOFTONIC may take any action it deems appropriate, in its sole discretion, including but not limited to: (i) Removing or disabling access to any prohibited content; (ii) suspending or terminating your access to the Marketplace without prior notice; (iii) Reporting your conduct to law enforcement authorities; (iv) Pursuing civil remedies, including injunctions and damages, to the fullest extent permitted by law. You agree to cooperate fully with SOFTONIC in any such investigation.
+
+4.7. Content review, moderation and takedown procedures
+
+SOFTONIC operates the Marketplace as a platform for third-party developers, and as such, we do not undertake to pre-screen, pre-approve, or actively monitor all Developer Content submitted to or made available on the Marketplace. However, SOFTONIC explicitly reserves the right, in its sole and absolute discretion, to review, refuse to post, remove, or restrict access to any Developer Content or App that we deem to be in violation of these Publishing Centre Terms, harmful, illegal, offensive, inaccurate, or otherwise inappropriate for the Marketplace. This includes content that may infringe on intellectual property rights, violate privacy, or pose a security risk to our users or infrastructure. Our decision to remove or restrict access to content is final and does not create any liability for SOFTONIC.
+
+If you, as a user or a third party, believe that any content or App available on the Marketplace infringes upon your rights (including intellectual property rights) or violates any applicable law, regulation, or these Publishing Centre Terms, we encourage you to report it to us promptly. You may submit a takedown request via our dedicated online reporting form (if available) or by emailing us directly at legal@softonic.com. Your request must include detailed information and supporting documentation to enable us to investigate effectively. This includes:
+
+Your contact information (name, organization, email, phone number).
+A clear and precise description of the content or App you believe is infringing or violating the terms.
+The specific URL(s) or location(s) of the objectionable content on the Marketplace.
+A detailed explanation of why you believe the content infringes your rights or violates the law, including specific legal bases if applicable.
+Any relevant supporting evidence or documentation.
+SOFTONIC will review valid and sufficiently detailed reports in a timely manner.
+
+If you are a copyright holder and believe that your rights have been infringed by content available on the Marketplace, you may submit a notice under the Digital Millennium Copyright Act (DMCA) or equivalent European legislation. SOFTONIC will review and respond in accordance with applicable legal standards.
+
+In the event of a mistaken removal, SOFTONIC may, but is not obligated to, restore access to Developer Content if the affected party provides sufficient evidence of compliance.
+
+4.8. Disclaimer of warranties
+
+You explicitly understand and agree that the Marketplace, along with all associated services, content, Apps provided through it, are offered on an " as is " and " as available " basis. This means that SOFTONIC provides the Marketplace with all faults and without any guarantees. SOFTONIC makes no warranties of any kind, whether express, implied, or statutory, regarding the operation, availability, or content of the Marketplace. This comprehensive disclaimer applies to the fullest extent permissible by applicable law.
+
+SOFTONIC expressly disclaims all implied warranties, including without limitation, implied warranties of merchantability, fitness for a particular purpose, non-infringement, and accuracy, completeness, reliability, or accuracy of any information, content, or apps available on the marketplace.
+
+SOFTONIC makes no warranty that: a) The Marketplace will be secure or error-free, or that any defects or errors will be corrected. While SOFTONIC strives for a secure and functional environment, it cannot guarantee absolute security or uninterrupted, error-free operation. Although all Apps undergo automated security scanning by trusted vendors to detect viruses, trojans or other malicious content, SOFTONIC does not warrant or assume any responsibility for the content or performance of the Applications; b) any App will meet your specific expectations or requirements. As stated, SOFTONIC does not develop or endorse third-party Apps, and therefore cannot guarantee their performance, quality, or suitability; c) the Marketplace will be available without interruption, timely, or free from viruses or other harmful components. The availability of the Marketplace is subject to various factors, including internet connectivity, server maintenance, and unforeseen technical issues.
+
+4.9. Limitation of liability
+
+To the maximum extent permitted by applicable law, in no event shall SOFTONIC, its affiliates, directors, officers, employees, agents, licensors, or suppliers be liable for any indirect, incidental, consequential, special, exemplary, or punitive damages arising out of or relating to your access to, use of, or inability to use the Marketplace or any App obtained from it. This includes, but is not limited to, damages for loss of profits, revenue, data, goodwill, business interruption, computer failure or malfunction, or the cost of procuring substitute goods or services, regardless of the legal theory (contract, tort, strict liability, or otherwise).
+
+SOFTONIC will not be held liable for any interruptions to such services, delays, errors, malfunctions and, in general, any other problems that originate from causes beyond the reasonable control of SOFTONIC, and/or due to wilful misconduct or fault of users and/or due to Force Majeure. Force Majeure is understood to include all those events beyond the reasonable control of SOFTONIC, such as failures of third parties, operators or service companies, acts of government, lack of access to third-party networks, acts or omissions by public authorities, those produced as a result of natural disasters, power outages, and the attack by hackers or other third parties to the security or integrity of the system. In any case, whatever their cause to the extent permitted by the applicable law, SOFTONIC shall have no liability whatsoever for any direct or indirect damages, consequential damages and/or loss of profits.
+
+To the extent permitted by the applicable law, SOFTONIC excludes all liability for damages of any kind that may result from the lack of truthfulness, accuracy, completeness and/or timeliness of the content transmitted, stored, made available or received, obtained or accessed through the Marketplace, nor for the content provided or offered by third parties or entities.
+
+SOFTONIC is not responsible for the content or information collected in the Marketplace, nor for the users’ contributions or for those opinions, comments, insights or other communications that are not issued directly by SOFTONIC. Despite the above, it is forbidden to send comments containing personal data of your own or of third parties, as well as comments containing any illegal content. SOFTONIC undertakes to comply with the security legal obligations and to adopt all security measures that are mandatory under applicable law. However, SOFTONIC cannot and does not warrant that internet transmissions are completely private or secure, that any information may not be read or intercepted by others, or that there will not be any viruses, other harmful elements in the content that may cause alterations in the computer systems as well as in documents or other systems stored therein. Correlatively SOFTONIC cannot accept any liability deriving therefrom.
+
+Notwithstanding anything to the contrary contained herein and to the maximum extent permitted by law, SOFTONIC’s total cumulative liability to you or any third party for any and all claims, damages, losses, or expenses arising under or in connection with these Publishing Centre Terms, whether in contract, tort (including negligence), or otherwise, shall not exceed one hundred Euros (€100). This limitation represents the maximum financial exposure of SOFTONIC for any and all claims related to these Publishing Centre Terms or your use of the Marketplace.
+
+This limitation of liability shall apply even if SOFTONIC has been advised of the possibility of such damages, and even if a remedy set forth herein is found to have failed its essential purpose. You acknowledge that this limitation is a fundamental element of the bargain between you and SOFTONIC and that the Marketplace would not be provided to you without such limitations.
+
+4.10. Indemnification
+
+You agree to defend, indemnify, and hold harmless SOFTONIC, its parent companies, subsidiaries, affiliates, as well as their respective officers, directors, employees, contractors, agents, licensors, and suppliers (collectively, the " lndemnified Parties ") from and against any and all claims, demands, actions, suits, losses, damages, liabilities, judgments, settlements, costs, and expenses (including reasonable attorneys' fees and
+
+This includes full responsibility for:
+
+Any Developer Content you submit, upload, or make available through the Marketplace, including claims of infringement of intellectual property rights, privacy rights, publicity rights, or any other proprietary rights of any person or entity;
+any allegation that your Developer Content is defamatory, misleading, deceptive, harmful, offensive, unlawful, or otherwise violates applicable law;
+any failure by you to comply with local, national, or international laws, regulations, governmental orders, or industry standards, including those relating to data protection, consumer protection, cybersecurity, export control, or digital services;
+Any breach by you of these Publishing Centre Terms, including any representation or warranty made by you herein;
+any damages, losses, liabilities, costs, or expenses arising from the performance, malfunction, security vulnerabilities, inaccuracies, or behavior of your Developer Content; and
+any interactions, disputes, or claims between you and end users of your App.
+This indemnification obligation will survive the termination of these Publishing Centre Terms and your use of the Marketplace. SOFTONIC reserves the right, at its own expense, to assume the exclusive defense and control of any matter otherwise subject to indemnification by you, and in such case, you agree to cooperate with SOFTONIC's defense of such claim.
+
+4.11. Termination
+
+SOFTONIC reserves the absolute right to immediately suspend or terminate your access to the Marketplace, or any part thereof, at any time and for any reason, with or without prior notice. Such reasons may include, but are not limited to, your violation of any provision of these Publishing Centre Terms, engagement in fraudulent or illegal activities, requests by law enforcement or other government agencies, unexpected technical issues or problems, extended periods of inactivity, or any other conduct that SOFTONIC, in its sale discretion, deems harmful to the Marketplace, other users, or third parties.
+
+Upon any suspension or termination of your access, all rights granted to you under these Publishing Centre Terms will cease immediately. SOFTONIC may, but is not obligated to, take immediate steps to delete or restrict access to all associated data, content, or Developer Content linked to your account, including any Apps you have submitted. SOFTONIC will not be liable to you or any third party for any damages resulting from the termination of your access or the deletion of your data. lt is your responsibility to maintain backups of your Developer Content.
+
+4.12.   Security, vulnerabilities and incident notification
+
+You are responsible for implementing and maintaining reasonable security measures for your Developer Content, including secure development practices, testing, and timely patching of vulnerabilities.
+
+If you become aware of any actual or suspected security vulnerability, malware, compromise, or incident affecting your Developer Content (including any unauthorised access to your systems used to build, sign, package, or distribute the App), you must notify SOFTONIC without undue delay and provide reasonably requested information to help assess impact and risk.
+
+SOFTONIC may, at its sole discretion, take measures to protect users and the Marketplace, including requesting additional information, suspending distribution, disabling access, requiring updated builds, displaying warnings, or removing affected Developer Content.
+
+Any security scanning or review performed by SOFTONIC (or by its vendors) is for SOFTONIC’s internal purposes only and does not constitute acceptance, certification, or a warranty that Developer Content is safe, compliant, or free from vulnerabilities.
+
+5.- Mobile Application Terms
+These terms (the “Mobile Application Terms”) govern the use of the Softonic Hub App mobile application (the “Application”). The Application provides users (“Users” or “You”) with services related to the installation, management, and discovery of software programs in APK, XAPK, and future versions may include other compatible formats, as well as additional services that may include catalogue browsing, personalised content recommendations, account-based features, communications, advertising, and community tools. The specific features available may vary depending on the version of the Application and may evolve over time. The specific functionalities of the Service are those available within the Application at any given time. These Application Terms operate as a standalone set of conditions specific to the Application and its functionalities. While they complement the SOFTONIC Terms of Use—applicable to the use of SOFTONIC’s website and related online services—they do not form a subsection or extension of those website terms. Android Package Kit (“APK”) refers to the standard installation package format used by the Android operating system. An APK is a compressed file that contains all components required to install and run an application, including compiled code, resources (such as images, layouts, and text strings), the application manifest, and the digital signature certificates. It is the native and traditional format for distributing Android applications.
+
+XAPK files (“XAPK”) refers to a packaged distribution format that bundles a base APK together with additional files, data files or split APKs, into a single compressed container. These additional files typically include large assets that exceed the size limits imposed on standalone APK files. XAPK cannot be installed directly by Android and requires an intermediary installer (such as the Application) to extract and correctly deploy all its components.
+
+The term XAPK is used solely for descriptive purposes to identify a type of file compatible with the Application. It does not imply affiliation, sponsorship, endorsement, or any relationship with any trademark holder of that denomination.
+
+Use of the Application includes downloading, installing, accessing, or otherwise using the Application. Please read these Mobile Application Terms carefully before you start using the Application, as they apply to all use of the Application.
+
+Users may access these Mobile Application Terms at any time through the links provided within the Application and on SOFTONIC’s official websites, in a dedicated section specifically intended for the legal information applicable to the Application. 
+
+SOFTONIC reserves the right to amend the content of these Mobile Application Terms from time to time to reflect legal changes or changes. Consequently, SOFTONIC recommends that users read these Terms each time they access and use the different services to review the terms applicable at that time.
+
+Download process of the Application
+
+The Application is made available for download exclusively through SOFTONIC’s official website. 
+
+By downloading, installing, or using the Application, You acknowledge that these Mobile Application Terms apply to Your use of the Application.
+
+Before using the Application for the first time, Users will be required to expressly accept these Mobile Application Terms through an active and express in-app consent banner.  The banner will provide access to the full text of the Terms so that you can review them before making your choice. To confirm your acceptance, You will need to provide a clear affirmative action  — such as ticking an unchecked checkbox or pressing a dedicated acceptance button — presented separately from any other consent requests. 
+
+You will not be able to access or use the Application until You have completed this explicit acceptance process. Your express in-app acceptance constitutes Your binding agreement to comply with these Mobile Application Terms.
+
+Download sources for XAPK /APK files and subsequent use within the Application
+
+Users may download XAPK/APK files featured and displayed in SOFTONIC either (i) directly from SOFTONIC’S official website - in which case these Mobile Application Terms apply together with the Terms and Conditions governing the use and download of content from the SOFTONIC website—or (ii) from authorised third-party websites through affiliate links that direct users to external software or applications (the “Affiliate Links”) or (iii) from third-party sources with no connection whatsoever to SOFTONIC.
+
+In line with the above, Users may obtain XAPK / APK files from external sources that are entirely unrelated to SOFTONIC and that are not featured, reviewed, or distributed through SOFTONIC’s website or Affiliate Links. The Application may detect and enable the installation of such files as part of its technical functionality, consistent with its purpose of “enabling the installation of third-party software packages in XAPK / APK format”. However, SOFTONIC does not host, endorse, verify, or assume any responsibility for XAPK / APK files obtained from non-SOFTONIC sources.
+
+When Users download software through Affiliate Links, SOFTONIC may receive a commission for its role of facilitating access to such content. Affiliate Links always redirect Users to the official or authorised websites of the relevant third-party developers or partners. Not all download links or editorial content include Affiliate Links. The use of Affiliate Links applies exclusively to content and downloads offered through SOFTONIC’s channels and does not affect the detection, management, or installation of XAPK /APK files within the Application.
+
+SOFTONIC does not develop, create, validate, review, or endorse any third-party apps (“Third-Party Applications”) available through the SOFTONIC official website catalogue. SOFTONIC’s role is limited to providing a platform through which such Third-Party Applications may be made available to Users. The presence of a Third-Party Applications in the catalogue does not imply SOFTONIC’s approval, recommendation, warranty, certification, or endorsement of its quality, safety, security, functionality, or compliance with any standards.
+
+All XAPK/APK files, regardless of their origin, remain the exclusive property of their respective developers, and SOFTONIC does not create, own, control, or claim any rights over them. All Third-Party Applications, XAPK/APK files are supplied by independent developers, who are solely responsible for their respective software, its content, performance, security, and behaviour. SOFTONIC assumes no responsibility or liability for any Third-Party Application or file, and your decision to download or install such content is made entirely at your own discretion and risk. 
+
+If You have previously downloaded XAPK/APK files — whether from SOFTONIC, from authorised third-party sources, or from any other external source — the Application may, through a local scanning process, detect such files once installed. The Application may then allow the User to install those previously downloaded XAPK/APK files on their device using standard Android installation mechanisms. SOFTONIC does not assume any responsibility for the content, safety, integrity, or performance of XAPK/APK files obtained from third-party sources.
+
+You acknowledge and accept that:
+
+Installing applications from outside official app stores (sideloading) carries inherent risks.
+SOFTONIC does not verify, endorse, or guarantee the safety, compatibility, or performance of Third-Party Applications installed using the Application.
+SOFTONIC is not responsible for any damage, data loss, malfunction, or security vulnerability arising from such installations.
+You install and use Third-Party Applications at your own risk.
+Users remain responsible for verifying the software they choose to install, understanding the risks associated with sideloading, and using appropriate security measures.
+
+Registration and account use
+
+Some current or future features of the Application may require the creation or use of a Softonic Account.
+
+When account based features are introduced:
+
+Section 2 (“Softonic Account Terms & Conditions”) will apply in full and you must expressly accept that legal terms before creating your account.
+You must provide accurate and updated information.
+You are responsible for maintaining the confidentiality of your credentials.
+Unauthorized access to your account is strictly prohibited.
+If the Application is used without an account, You acknowledge that certain functionalities may be limited.
+
+Payments, Subscriptions, and Advertising:  
+
+SOFTONIC may offer paid features or subscription plans, including premium access tiers, within the Application. Where applicable, the specific pricing, billing cycle, automatic renewal terms, and cancellation conditions will be clearly communicated to the User before any charge is incurred. Refunds are governed by the policies of the applicable distribution platform and by consumer protection regulations in force in the User's jurisdiction.  The Application may display advertising content, including personalised advertising and sponsored content. Sponsored listings will be clearly identified as such. Personalised advertising requires the User's prior consent, in accordance with the Privacy Policy. SOFTONIC may receive compensation for affiliate links or sponsored placements that facilitate access to third-party content; this does not affect the independence of SOFTONIC's editorial catalogue
+
+Device permissions and local processing
+
+To operate correctly, the Application may request certain android system permissions, including:
+
+Storage access to detect XAPK/APK files and read their metadata.
+Access to the list of installed applications to identify available updates and allow launching installed apps.
+Access to technical device information, such as model, Android version, and architecture, for diagnostic and performance purposes.
+Unless otherwise stated in the Privacy Policy and subject to your explicit consent where required  through, SOFTONIC processes the minimum data necessary to provide the Application's functionalities. Some features, including analytics, crash reporting, account-based services, and content personalization, may involve transmission of data to SOFTONIC or authorised third-party service providers (Analytics and crash reporting tools e.g., Firebase Analytics, Crashlytics). These optional tools will only be activated after you have provided valid consent through the in-app consent mechanism.
+
+For more information about how SOFTONIC processes your data and the terms governing your use of our services, please refer to our Privacy Policy and Terms & Conditions.
+
+Use of the Application and user obligations
+
+You agree to use the Application in a diligent, lawful, and proper manner. You must not use the Application for illegal, fraudulent, harmful, or unauthorised purposes, nor engage in any activity that could damage, disable, or impair SOFTONIC’s infrastructure or interfere with the proper functioning of the Application. This includes, without limitation, distributing malicious software, violating third-party rights, modifying, decompiling, reverse engineering, or otherwise tampering with the Application, circumventing Android security mechanisms or system protections, or uploading or distributing content that infringes intellectual property rights. You may not use the Application for commercial purposes unless expressly authorised by SOFTONIC.
+
+In addition, You agree to comply with all applicable local, national, and international laws and regulations. This includes respecting the intellectual property rights of SOFTONIC and third-party developers—such as copyrights, trademarks, patents, and trade secrets—and ensuring that your use of the Application or any Third-Party Applications does not compromise device or network security or facilitate malicious activity. Any unlawful, fraudulent, or harmful use of the Application or Third-Party Applications is strictly prohibited. 
+
+You are solely responsible for any damages resulting from your misuse of the Application.
+
+The Application may allow Users to submit reviews, ratings, comments, or other content ("User Generated Content" or “UGC”). Users retain ownership of their UGC but grant SOFTONIC a worldwide, non-exclusive, royalty-free, sublicensable licence to use, reproduce, display, and distribute such content within the platform for operational purposes. Users are solely responsible for their UGC and warrant that it does not infringe third-party rights, is not false or misleading, and complies with these Terms. SOFTONIC reserves the right to moderate, remove, or disable access to any UGC that violates these Terms, without prior notice.
+
+Mandatory updates and auto-update mechanism
+
+SOFTONIC may require Users to install the latest available version of the Application in order to continue accessing its features and services. When an update is mandatory, SOFTONIC will provide the necessary information and, where required by applicable law, request the User’s explicit consent before proceeding.
+
+Updates may also introduce new functionalities or technical capabilities that require additional device permissions or access to specific system resources. These features may involve new forms of data processing, or rely on functionalities such as user registration and login, push notifications, advertising or sponsored content, in-app purchases, affiliate mechanisms, or premium features. Should any such functionalities be implemented, SOFTONIC will provide clear and prior information regarding the nature and purpose of the new permissions or data processing activities and will request the user’s explicit consent whenever required by applicable law.
+
+These permissions may be essential for the proper functioning of the updated version of the Application. In such cases, SOFTONIC will clearly indicate the nature of the new permissions and the purpose for which they are required, so that the user can provide informed consent. If the User chooses not to grant the required permissions, certain features—or the Application as a whole—may become partially or fully unavailable.
+
+You acknowledge and accept that:
+
+The Application may temporarily block access until the required update is installed.
+Updates are distributed exclusively through SOFTONIC’s websites.
+Certain updates may include essential security, compatibility, or performance improvements.
+Intellectual property
+
+All intellectual property rights relating to the Application—including its software code, architecture, design, user interface, graphics, trademarks, logos, text, and any other content or materials—are owned exclusively by SOFTONIC or its licensors and are protected by applicable copyright, trademark, patent, and other intellectual property laws.
+
+SOFTONIC grants you a limited, revocable, non-exclusive, non-transferable, and non-sublicensable licence to download and use the Application solely for your personal, private, and non-commercial use, in accordance with these Terms. No other rights are granted, whether expressly, implicitly, or by estoppel.
+
+Except where expressly permitted by SOFTONIC in writing, you may not reproduce, modify, adapt, translate, distribute, sell, lease, lend, publicly communicate, display, decompile, reverse engineer, disassemble, or create derivative works from the Application or any of its components. Any unauthorised use of the Application or of SOFTONIC’s intellectual property is strictly prohibited and may result in civil and criminal liability.
+
+All XAPK/APK files and any other third-party software detected, managed, or installed through the Application remain the exclusive property of their respective developers or rights holders. SOFTONIC does not create, own, control, or claim any intellectual property rights over such third-party content, nor does the Application grant SOFTONIC any rights beyond those strictly necessary to enable its technical functionalities.
+
+The Application facilitates the detection and installation of XAPK/APK files that the user has previously downloaded from SOFTONIC, from authorised third-party sources, or from any other external source. The Application does not alter, modify, or appropriate such files, and SOFTONIC fully respects all intellectual property rights associated with third-party software.
+
+Users are responsible for ensuring that their acquisition, storage, and installation of third-party XAPK/APK files comply with applicable laws and with the rights of the corresponding developers.
+
+Disclaimer and warranties
+
+To the extent permitted by applicable law, the Application is provided “as is” and “as available”, without warranties of any kind, whether express or implied. 
+
+SOFTONIC acts solely as a technical intermediary that facilitates the detection and installation of XAPK/APK files on the User's device. SOFTONIC does not develop, produce, select, or modify the content of any third-party files managed through the Application. Your use of the Application and of any third-party content is at your sole risk.
+
+SOFTONIC does not guarantee that the Application, or any service or content within it, will always be available or uninterrupted, nor that it will be compatible with all devices, configurations, or Android version. The Application is provided free of charge and on a temporary, non-guaranteed basis. SOFTONIC may suspend, withdraw, discontinue, or modify the Application at any time without notice.
+
+You are responsible for ensuring that your device meets the technical requirements necessary to operate the Application.
+
+SOFTONIC does not represent that the Application is appropriate or available in all locations. SOFTONIC may limit the availability of the Application or any related service to any person or geographic area at any time.
+
+SOFTONIC also does not guarantee the accuracy, integrity, security, performance, or reliability of any third-party software—including XAPK/APK files—detected, managed, or installed through the Application, regardless of whether such content originates from SOFTONIC, from authorised third-party sources, or from any other external source.
+
+SOFTONIC is not responsible for any loss of data, corruption, device damage, reduced performance, malfunction, or any other harm resulting from the use of the Application or from the installation or execution of third-party software. Your use of the Application and of any third-party content is at your sole risk, and you are solely responsible for ensuring that such content is obtained and used in compliance with applicable laws and with the rights of the corresponding developers.
+
+Limitation of liability
+
+To the maximum extent permitted by applicable law, in no event shall SOFTONIC, its affiliates, directors, officers, employees, agents, licensors, or suppliers be liable for any indirect, incidental, consequential, special, exemplary, or punitive damages arising from or related to the use of the Application or any third-party software managed, detected, or installed through it. This includes, without limitation, device damage, data loss, corruption, reduced performance, or malfunction resulting from the installation or execution of third-party software (including XAPK/APK files); security issues, vulnerabilities, harmful code, or malicious behaviour present in Third-Party Applications or files, regardless of whether such content was obtained from SOFTONIC, through affiliate links, or from any other external source; and any interruption, suspension, unavailability, delay, or modification of the Application or any of its functionalities.
+
+SOFTONIC shall also not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, including but not limited to loss of data, loss of profits, loss of business opportunities, loss of goodwill, or loss of use, even if SOFTONIC has been advised of the possibility of such damages.
+
+Furthermore, SOFTONIC will not be held liable for any interruptions to such services, delays, errors, malfunctions and, in general, any other problems that originate from causes beyond the reasonable control of SOFTONIC, and/or dueto wilful misconduct or fault of users and/or dueto Force Majeure. Force Majeure is understood to include all those events beyond the reasonable control of SOFTONIC, such as failures of third parties, operators or service companies, acts of government, lack of access to third-party networks, acts or omissions by public authorities, those produced as a result of natural disasters, power outages, and the attack by hackers or other third parties to the security or integrity of the system. In any case, and to the maximum extent permitted by applicable law, SOFTONIC's liability for events of Force Majeure shall be fully excluded.
+
+Notwithstanding anything to the contrary contained herein and to the maximum extent permitted by law, SOFTONIC's total cumulative liability to you or any third party for any and all claims, damages, losses, or expenses arising under or in connection with the Application, whether in contract, tort (including negligence), or otherwise, shall not exceed one hundred Euros (€100). This limitation represents the maximum financial exposure of SOFTONIC for any and all claims related to these Application Terms or your use of the Application.
+
+Nothing in these Terms shall limit or exclude liability that cannot be limited or excluded under applicable law.
+
+Suspension and termination
+
+SOFTONIC may suspend or terminate your access to the Application, whether temporarily or permanently, if you breach these Mobile Application Terms or any other legal document issued by SOFTONIC, if you misuse the Application or engage in harmful, fraudulent, or unlawful activity, or if SOFTONIC decides to discontinue the Application or any of its services. SOFTONIC may also take any measures it deems necessary to protect its systems, users, or third-party rights in the event of suspected misuse. 
+
+Upon termination, You must immediately cease all use of the Application, delete it from your device, and acknowledge that you will no longer have access to any functionalities or services associated with it. Termination does not limit SOFTONIC’s right to pursue any legal or equitable remedies available under applicable law.
+
+Governing law
+
+These Mobile Application Terms are governed by Spanish law and applicable European regulations, including GDPR and LOPDGDD.
+
+Any disputes arising out of or in connection with these Terms shall be submitted to the courts of Barcelona, Spain, without prejudice to the mandatory rules of jurisdiction applicable in consumer matters.
+
+6.- General miscellaneous provisions
+(This section applies to all interactions and services under these Terms)
+
+These Terms are governed by and construed in accordance with the laws of Spain. Any disputes shall be subject to the competent courts of Barcelona, Spain, unless mandatory consumer protection laws dictate otherwise.
+
+The failure of SOFTONIC to enforce any provision of these Terms shall not be deemed a waiver of future enforcement.
+
+If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+
+SOFTONIC shall not be liable for any delay or failure to perform resulting from causes outside its reasonable control, including acts of God, natural disasters, war, terrorism, labor disputes, or Internet outages.
+
+You may not assign or transfer any of your rights or obligations under these Terms without prior written consent from SOFTONIC. Any attempted assignment in violation of this section shall be null and void.
+
+These Terms constitute the entire agreement between you and SOFTONIC with respect to the subject matter hereof and supersede all prior or contemporaneous communications, whether electronic, oral, or written.
+
+Nothing in these Terms shall be construed as creating a partnership, joint venture, employment, or agency relationship between you and SOFTONIC. Neither party has any authority to bind the other in any respect.
+
+The headings in these Terms are for convenience only and shall not affect their interpretation.
+
+The original text of these Terms is in English. Any translation is provided for convenience only, and in the event of a conflict between the English version and any translated version, the English version shall prevail.
+
+You consent to receive communications from SOFTONIC electronically, and you agree that all agreements, notices, disclosures, and other communications that SOFTONIC provides to you electronically satisfy any legal requirement that such communications be in writing.
+
+For any questions regarding these Terms, please contact SOFTONIC at: Softonic International, S.A. Carrer de Roc Boronat 117 08018 Barcelona, Spain. Email: legal@softonic.com
+
+These Terms of Use were last updated on June 2026
+
+The name and logo of Softonic are registered trademarks of Softonic International, S.A. Copyright Softonic International, S.A. © 1997-2025 – All rights reserved.
