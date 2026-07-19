@@ -6,3 +6,4 @@ pypdf
 google-genai
 openai
 python-multipart
+gunicorn
